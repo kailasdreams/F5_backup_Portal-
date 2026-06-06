@@ -1,0 +1,18 @@
+{
+  "ftp_host": "",
+  "ftp_port": 21,
+  "ftp_user": "",
+  "ftp_pass": "",
+  "ftp_path": "/f5_backups",
+  "schedule_time": "17:00",
+  "schedule_enabled": true,
+  "schedule_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ]
+}

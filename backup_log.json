@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-06-06 17:00:43",
+    "device_id": "dd9de575",
+    "device_label": "LTM01",
+    "host": "10.1.20.10",
+    "status": "SUCCESS",
+    "file": "LTM01_20260606_170028.ucs",
+    "size_bytes": 1048576,
+    "error": null,
+    "ftp_status": "N/A",
+    "trigger": "Scheduled"
+  },
+  {
+    "timestamp": "2026-06-06 16:55:31",
+    "device_id": "dd9de575",
+    "device_label": "LTM01",
+    "host": "10.1.20.10",
+    "status": "SUCCESS",
+    "file": "LTM01_20260606_165510.ucs",
+    "size_bytes": 1048576,
+    "error": null,
+    "ftp_status": "N/A",
+    "trigger": "Manual"
+  }
+]

@@ -1,0 +1,6 @@
+streamlit>=1.35.0
+paramiko>=3.4.0
+requests>=2.31.0
+urllib3>=2.2.0
+schedule>=1.2.1
+pandas>=2.2.0
